@@ -34,7 +34,7 @@ Types: General, Khan, Admiral, Scientist, Engineer, Merchant, Artist, Writer, Mu
 
 ## Contributing names
 
-- Real, historical people only
+- Real, historical people only, except names from the original *Civ V* lists
 - Place them in the era they were most active, and under the type they are best known for:
 
   | Era | Years |
@@ -55,6 +55,7 @@ Types: General, Khan, Admiral, Scientist, Engineer, Merchant, Artist, Writer, Mu
 
 ## Sources
 
+- [Civ V historical figures](https://civilization.fandom.com/wiki/List_of_historical_figures_in_Civ5), including *Brave New World*
 - [More Great People](https://steamcommunity.com/sharedfiles/filedetails/?id=3425494532) by Gaia
 - Artwork by Manitorio
 - [Great Prophet list](https://forums.civfanatics.com/threads/1-vt-add-unique-names-for-great-prophets.679785/) by Tomatekh

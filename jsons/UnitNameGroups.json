@@ -80,7 +80,11 @@
 			"Tümen Jasagtu Khan",
 			"Abtai Sain Khan",
 			"Gushi Khan",
-			"Erdeni Batur"
+			"Erdeni Batur",
+			"Güyük Khan",
+			"Möngke Khan",
+			"Mengu-Timur",
+			"Temür Khan"
 		]
 	},
 	{
@@ -121,7 +125,12 @@
 			"Han Xin",
 			"Belisarius",
 			"Khalid ibn al-Walid",
-			"Charles Martel"
+			"Charles Martel",
+			"Arminius",
+			"Cao Cao",
+			"Hamilcar Barca",
+			"Leonidas",
+			"Zhuge Liang"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -169,7 +178,13 @@
 			"Oliver Cromwell",
 			"Shivaji",
 			"George Washington",
-			"Toussaint Louverture"
+			"Toussaint Louverture",
+			"Ahuitzotl",
+			"Akbar",
+			"Hernán Cortés",
+			"Eugene of Savoy",
+			"Ivan the Terrible",
+			"Francisco Pizarro"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -193,7 +208,9 @@
 			"José de San Martín",
 			"Stonewall Jackson",
 			"Tecumseh",
-			"Saigō Takamori"
+			"Saigō Takamori",
+			"Geronimo",
+			"Sitting Bull"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -311,7 +328,8 @@
 			"Chabrias",
 			"Pompey",
 			"Artemisia I of Caria",
-			"Demetrius Poliorcetes"
+			"Demetrius Poliorcetes",
+			"Pytheas"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -329,7 +347,9 @@
 			"Choe Mu-seon",
 			"Vettor Pisani",
 			"Carlo Zeno",
-			"Roger de Flor"
+			"Roger de Flor",
+			"Erik the Red",
+			"Leif Erikson"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -363,7 +383,11 @@
 			"Comte de Grasse",
 			"Fyodor Ushakov",
 			"John Paul Jones",
-			"Pierre André de Suffren"
+			"Pierre André de Suffren",
+			"Jacques Cartier",
+			"James Cook",
+			"John Hawkins",
+			"Shi Lang"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -478,7 +502,9 @@
 			"Anaximenes",
 			"Heraclitus",
 			"Xenophanes",
-			"Kanada"
+			"Kanada",
+			"Merit-Ptah",
+			"Xi Ling Shi"
 		],
 		"uniques": [
 			"Only available <during the [Ancient era]>",
@@ -506,7 +532,10 @@
 			"Gan De",
 			"Aryabhata",
 			"Brahmagupta",
-			"Apollonius of Perga"
+			"Apollonius of Perga",
+			"Nabu-rimanni",
+			"Socrates",
+			"Zu Chongzhi"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -528,7 +557,8 @@
 			"Averroes",
 			"Ibn al-Nafis",
 			"Roger Bacon",
-			"Leonardo Fibonacci"
+			"Leonardo Fibonacci",
+			"Al-Razi"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -557,7 +587,8 @@
 			"Robert Hooke",
 			"Leonhard Euler",
 			"Antoine Lavoisier",
-			"Joseph Priestley"
+			"Joseph Priestley",
+			"Francis Bacon"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -602,7 +633,8 @@
 			"Erwin Schrödinger",
 			"Srinivasa Ramanujan",
 			"Marie Curie",
-			"Claude Shannon"
+			"Claude Shannon",
+			"Andrey Kolmogorov"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -623,7 +655,9 @@
 			"Carl Sagan",
 			"Peter Higgs",
 			"Luc Montagnier",
-			"Robert Gallo"
+			"Robert Gallo",
+			"Andrei Sakharov",
+			"Mary Leakey"
 		],
 		"uniques": [
 			"Only available <during the [Atomic era]>",
@@ -705,7 +739,8 @@
 			"Liang Lingzan",
 			"Yi Xing",
 			"Yuwen Kai",
-			"Li Chun"
+			"Li Chun",
+			"Cai Lun"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -751,7 +786,10 @@
 			"Thomas Newcomen",
 			"James Watt",
 			"Eli Whitney",
-			"Richard Arkwright"
+			"Richard Arkwright",
+			"Benjamin Franklin",
+			"Charles-Augustin de Coulomb",
+			"Wilhelm Schickard"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -772,7 +810,17 @@
 			"Robert Fulton",
 			"Joseph Bazalgette",
 			"John A. Roebling",
-			"Rudolf Diesel"
+			"Rudolf Diesel",
+			"Ferdinand de Lesseps",
+			"George Eastman",
+			"Henry Bessemer",
+			"Joseph Marie Jacquard",
+			"Louis Daguerre",
+			"Nain Singh Rawat",
+			"Nikolaus Otto",
+			"Norbert Rillieux",
+			"Samuel Morse",
+			"William T. G. Morton"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -794,7 +842,9 @@
 			"Willis Carrier",
 			"Hugo Junkers",
 			"Hedy Lamarr",
-			"Henry Ford"
+			"Henry Ford",
+			"Antoni Gaudí",
+			"George Washington Goethals"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -819,7 +869,8 @@
 			"Kelly Johnson",
 			"Steve Wozniak",
 			"Vint Cerf",
-			"Robert Kahn"
+			"Robert Kahn",
+			"Charles Stark Draper"
 		],
 		"uniques": [
 			"Only available <during the [Atomic era]>",
@@ -873,7 +924,8 @@
 			"Wenamun",
 			"Gyges of Lydia",
 			"Colaeus of Samos",
-			"Sostratus of Aegina"
+			"Sostratus of Aegina",
+			"Harkhuf"
 		],
 		"uniques": [
 			"Only available <during the [Ancient era]>",
@@ -894,7 +946,8 @@
 			"Lucius Caecilius Iucundus",
 			"Gaius Sergius Orata",
 			"Fan Li",
-			"Bai Gui"
+			"Bai Gui",
+			"Aretas III"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -912,7 +965,10 @@
 			"Godric of Finchale",
 			"Pu Shougeng",
 			"Richard Whittington",
-			"Shen Wansan"
+			"Shen Wansan",
+			"Maffeo Polo",
+			"Niccolò Polo",
+			"Wang Anshi"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -936,7 +992,21 @@
 			"Josiah Child",
 			"Jacques Cœur",
 			"Afanasy Nikitin",
-			"Mayer Amschel Rothschild"
+			"Mayer Amschel Rothschild",
+			"Adam Smith",
+			"Alvise Cadamosto",
+			"Ambrogio Contarini",
+			"Anthony van Diemen",
+			"Antonio Pigafetta",
+			"Cesare Federici",
+			"Gasparo Balbi",
+			"Giosafat Barbaro",
+			"Giovanni Caboto",
+			"Niccolò de' Conti",
+			"Raja Todar Mal",
+			"Shah Jahan",
+			"Sir Alexander Mackenzie",
+			"Sir Thomas Roe"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -960,7 +1030,9 @@
 			"Eleuthère Irénée du Pont",
 			"Alfred Krupp",
 			"Marshall Field",
-			"Jamsetji Tata"
+			"Jamsetji Tata",
+			"Giovanni Battista Belzoni",
+			"John Stuart Mill"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -981,7 +1053,8 @@
 			"Helena Rubinstein",
 			"Harvey Firestone",
 			"Kiichiro Toyoda",
-			"Milton S. Hershey"
+			"Milton S. Hershey",
+			"John Maynard Keynes"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -1108,7 +1181,8 @@
 			"Vyasa",
 			"Archilochus",
 			"Tyrtaeus",
-			"Alcman"
+			"Alcman",
+			"Thespis"
 		],
 		"uniques": [
 			"Only available <during the [Ancient era]>",
@@ -1125,7 +1199,8 @@
 			"Clonas",
 			"Polymnestus",
 			"Shi Kuang",
-			"Lasus of Hermione"
+			"Lasus of Hermione",
+			"Ling Lun"
 		],
 		"uniques": [
 			"Only available <during the [Ancient era]>",
@@ -1148,7 +1223,9 @@
 			"Timanthes",
 			"Scopas",
 			"Agesander of Rhodes",
-			"Wu Daozi"
+			"Wu Daozi",
+			"Wang Xizhi",
+			"Yan Liben"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -1175,7 +1252,9 @@
 			"Seneca",
 			"Thiruvalluvar",
 			"Li Bai",
-			"Du Fu"
+			"Du Fu",
+			"Bhāsa",
+			"Lucian of Samosata"
 		],
 		"uniques": [
 			"Only available <during the [Classical era]>",
@@ -1215,7 +1294,11 @@
 			"Mi Fu",
 			"Zhang Zeduan",
 			"Simone Martini",
-			"Ambrogio Lorenzetti"
+			"Ambrogio Lorenzetti",
+			"Huang Gongwang",
+			"Ibn Muqla",
+			"Qian Xuan",
+			"Wang Ximeng"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -1238,7 +1321,13 @@
 			"Chrétien de Troyes",
 			"Wolfram von Eschenbach",
 			"Hafez",
-			"Christine de Pizan"
+			"Christine de Pizan",
+			"Amir Khusrau",
+			"Bertrand de Bar-sur-Aube",
+			"Ki no Tsurayuki",
+			"Shi Nai'an",
+			"Yoshida Kenkō",
+			"Yunus Emre"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -1261,7 +1350,8 @@
 			"Notker the Stammerer",
 			"Bernart de Ventadorn",
 			"Beatriz de Dia",
-			"Francesco Landini"
+			"Francesco Landini",
+			"Al-Kindi"
 		],
 		"uniques": [
 			"Only available <during the [Medieval era]>",
@@ -1289,7 +1379,32 @@
 			"Pieter Bruegel the Elder",
 			"Artemisia Gentileschi",
 			"Johannes Vermeer",
-			"Andrei Rublev"
+			"Andrei Rublev",
+			"Adrien Carpentiers",
+			"Antonello da Messina",
+			"Bartholomeus Spranger",
+			"Bernat Martorell",
+			"El Greco",
+			"Francisco de Zurbarán",
+			"Frans Post",
+			"George Gower",
+			"Gilbert Stuart",
+			"Giovanni Bellini",
+			"Giuseppe Arcimboldo",
+			"Hiranand",
+			"Jean Clouet",
+			"Jean-Honoré Fragonard",
+			"Jean Fouquet",
+			"Jiao Bingzhen",
+			"Kanō Masanobu",
+			"Paolo Uccello",
+			"Petrus Christus",
+			"Pieter Brueghel the Younger",
+			"Qiu Ying",
+			"Sultan Muhammad",
+			"Thomas Gainsborough",
+			"Tintoretto",
+			"Willem van de Velde the Younger"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -1313,7 +1428,17 @@
 			"Lope de Vega",
 			"Daniel Defoe",
 			"Jonathan Swift",
-			"Cao Xueqin"
+			"Cao Xueqin",
+			"Bartolomé de las Casas",
+			"Chikamatsu Monzaemon",
+			"Edmund Spenser",
+			"François Rabelais",
+			"Friedrich Schiller",
+			"Lanling Xiaoxiao Sheng",
+			"Ludovico Ariosto",
+			"Thomas Malory",
+			"Ueda Akinari",
+			"Vittorio Alfieri"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -1348,7 +1473,16 @@
 			"Luigi Boccherini",
 			"Antonio Salieri",
 			"Muzio Clementi",
-			"Wolfgang Amadeus Mozart"
+			"Wolfgang Amadeus Mozart",
+			"Carlo Gesualdo",
+			"Emerico Lobo de Mesquita",
+			"Esteban Salas y Castro",
+			"Gaspar Fernandes",
+			"Jacob Obrecht",
+			"Johannes Ockeghem",
+			"Mirabai",
+			"Yamada Kengyo",
+			"Yatsuhashi Kengyo"
 		],
 		"uniques": [
 			"Only available <during the [Renaissance era]>",
@@ -1374,7 +1508,36 @@
 			"Utagawa Hiroshige",
 			"Berthe Morisot",
 			"Pierre-Auguste Renoir",
-			"Edvard Munch"
+			"Edvard Munch",
+			"Alphonse de Neuville",
+			"Asher Brown Durand",
+			"Bahram Kirmanshahi",
+			"Edmund Leighton",
+			"Emanuel Leutze",
+			"Francesco Hayez",
+			"Frederic Remington",
+			"George Peter Alexander Healy",
+			"Georges Seurat",
+			"Gustave Caillebotte",
+			"Henri de Toulouse-Lautrec",
+			"Henri Rousseau",
+			"Horace Vernet",
+			"Ilya Repin",
+			"James Abbott McNeill Whistler",
+			"József Borsos",
+			"Karl Bryullov",
+			"Martin Johnson Heade",
+			"Paul Delaroche",
+			"Paul Gauguin",
+			"Raja Ravi Varma",
+			"Sergey Vasilyevich Ivanov",
+			"Utagawa Toyokuni",
+			"Utagawa Kuniyoshi",
+			"Viktor Vasnetsov",
+			"William-Adolphe Bouguereau",
+			"William Simpson",
+			"Winslow Homer",
+			"Yanagawa Shigenobu"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -1399,7 +1562,22 @@
 			"Herman Melville",
 			"Emily Dickinson",
 			"Oscar Wilde",
-			"Anton Chekhov"
+			"Anton Chekhov",
+			"Alexandre Dumas",
+			"Arthur Conan Doyle",
+			"Harriet Beecher Stowe",
+			"Henry David Thoreau",
+			"James Fenimore Cooper",
+			"Jorge Isaacs",
+			"José Hernández",
+			"Lewis Carroll",
+			"Nathaniel Hawthorne",
+			"Nikolai Gogol",
+			"Rubén Darío",
+			"Rudyard Kipling",
+			"Stephen Crane",
+			"Walt Whitman",
+			"Washington Irving"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -1423,7 +1601,16 @@
 			"Franz Liszt",
 			"Clara Schumann",
 			"Richard Wagner",
-			"Giuseppe Verdi"
+			"Giuseppe Verdi",
+			"Camille Saint-Saëns",
+			"Francisco Manuel da Silva",
+			"Hugo Wolf",
+			"Johann Strauss II",
+			"Manuel Saumell",
+			"Mikhail Mishaqa",
+			"Modest Mussorgsky",
+			"Niccolò Paganini",
+			"Taizan Higuchi"
 		],
 		"uniques": [
 			"Only available <during the [Industrial era]>",
@@ -1445,7 +1632,11 @@
 			"Amedeo Modigliani",
 			"Marc Chagall",
 			"Piet Mondrian",
-			"Edward Hopper"
+			"Edward Hopper",
+			"Ansel Adams",
+			"August Haake",
+			"Grant Wood",
+			"Torajiro Kasai"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -1470,7 +1661,15 @@
 			"Federico García Lorca",
 			"Zora Neale Hurston",
 			"George Orwell",
-			"Albert Camus"
+			"Albert Camus",
+			"D. H. Lawrence",
+			"H. G. Wells",
+			"Joseph Conrad",
+			"L. Frank Baum",
+			"Maxim Gorky",
+			"Natsume Sōseki",
+			"Roberto Arlt",
+			"William Butler Yeats"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -1498,7 +1697,18 @@
 			"Bessie Smith",
 			"Benny Goodman",
 			"Édith Piaf",
-			"Charlie Parker"
+			"Charlie Parker",
+			"Alban Berg",
+			"Carlos Chávez",
+			"Charles Ives",
+			"Erik Satie",
+			"Gustav Holst",
+			"Hanna Petros",
+			"Prince Benbadhanabongse",
+			"Sayed Darwish",
+			"Silvestre Revueltas",
+			"Solomon Linda",
+			"Ulvi Cemal Erkin"
 		],
 		"uniques": [
 			"Only available <during the [Modern era]>",
@@ -1523,7 +1733,9 @@
 			"Keith Haring",
 			"Cindy Sherman",
 			"Steven Spielberg",
-			"Diego Maradona"
+			"Diego Maradona",
+			"Friedensreich Hundertwasser",
+			"Stanley Kubrick"
 		],
 		"uniques": [
 			"Only available <during the [Atomic era]>",
@@ -1546,7 +1758,8 @@
 			"Yukio Mishima",
 			"Chinua Achebe",
 			"Gabriel García Márquez",
-			"William Gibson"
+			"William Gibson",
+			"Pablo Neruda"
 		],
 		"uniques": [
 			"Only available <during the [Atomic era]>",
@@ -1576,7 +1789,15 @@
 			"Fela Kuti",
 			"Michael Jackson",
 			"Madonna",
-			"Bob Geldof"
+			"Bob Geldof",
+			"Alla Rakha",
+			"Benjamin Britten",
+			"David Blanasi",
+			"John Coolidge Adams",
+			"Louis W. Ballard",
+			"Prince Buster",
+			"Steve Reich",
+			"Wasitodiningrat"
 		],
 		"uniques": [
 			"Only available <during the [Atomic era]>",
@@ -1655,7 +1876,8 @@
 			"Billie Eilish",
 			"Bad Bunny",
 			"Kurt Cobain",
-			"Tupac Shakur"
+			"Tupac Shakur",
+			"R. Carlos Nakai"
 		],
 		"uniques": [
 			"Only available <during the [Information era]>",
