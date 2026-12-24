@@ -17,7 +17,7 @@
 
 ## How it works
 
-Names live in [`jsons/UnitNameGroups.json`](jsons/UnitNameGroups.json). Each group is named `[Type] - [Era]` and is tagged with its Great Person type, so names are only given out during the matching era:
+Names live in [`jsons/UnitNameGroups.json`](jsons/UnitNameGroups.json). Each group is named `[Type] - [Era]` and is tagged with its Great Person type, so names are only given out during the matching era. Older religious figures are in a `Prophet` group without an era, so they can appear at any time:
 
 ```json
 {
