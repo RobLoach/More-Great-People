@@ -60,6 +60,7 @@
 		"unitNames": [
 			"Genghis Khan",
 			"Subutai",
+			"Khutulun",
 			"Jebe",
 			"Muqali",
 			"Batu Khan",
@@ -120,6 +121,9 @@
 		"unitNames": [
 			"Hannibal",
 			"Julius Caesar",
+			"Amanirenas",
+			"Trưng Trắc",
+			"Zenobia",
 			"Pyrrhus",
 			"Scipio Africanus",
 			"Sun Tzu",
@@ -146,6 +150,7 @@
 		"unitNames": [
 			"Charlemagne",
 			"Tamerlane",
+			"Tomoe Gozen",
 			"William the Conqueror",
 			"Saladin",
 			"Richard the Lionheart",
@@ -168,6 +173,7 @@
 		"unitNames": [
 			"Joan of Arc",
 			"Johan Tserclaes, Count of Tilly",
+			"Nzinga of Ndongo",
 			"Albrecht von Wallenstein",
 			"Maurice of Nassau",
 			"Frederick the Great",
@@ -354,6 +360,8 @@
 		"unitNames": [
 			"Henry the Navigator",
 			"Afonso de Albuquerque",
+			"Grace O'Malley",
+			"Piri Reis",
 			"Andrea Doria",
 			"Hayreddin Barbarossa",
 			"Turgut Reis",
@@ -388,6 +396,8 @@
 		"unitNames": [
 			"Lord Nelson",
 			"Matthew C. Perry",
+			"Laskarina Bouboulina",
+			"Zheng Yi Sao",
 			"David Farragut",
 			"George Dewey",
 			"Fernando Villaamil",
@@ -531,6 +541,7 @@
 		"unitNames": [
 			"Al-Khwarizmi",
 			"Alhazen",
+			"Ibn Khaldun",
 			"Avicenna",
 			"Al-Farabi",
 			"Al-Biruni",
@@ -582,6 +593,7 @@
 		"unitNames": [
 			"Michael Faraday",
 			"Gregor Mendel",
+			"Mary Anning",
 			"Dmitri Mendeleev",
 			"Louis Pasteur",
 			"James Clerk Maxwell",
@@ -605,6 +617,7 @@
 		"unitNames": [
 			"Albert Einstein",
 			"Niels Bohr",
+			"Emmy Noether",
 			"Enrico Fermi",
 			"Werner Heisenberg",
 			"John von Neumann",
@@ -627,6 +640,9 @@
 		"unitNames": [
 			"Richard Feynman",
 			"Francis Crick",
+			"Barbara McClintock",
+			"Katherine Johnson",
+			"Norman Borlaug",
 			"James Watson",
 			"Stephen Hawking",
 			"Grace Hopper",
@@ -776,6 +792,7 @@
 		"unitNames": [
 			"George Stephenson",
 			"Isambard Kingdom Brunel",
+			"Emily Warren Roebling",
 			"Gustave Eiffel",
 			"Alexander Graham Bell",
 			"Thomas Edison",
@@ -844,6 +861,8 @@
 		"unitNames": [
 			"James Dyson",
 			"Marc Raibert",
+			"Shigeru Miyamoto",
+			"Sid Meier",
 			"Tim Berners-Lee",
 			"Linus Torvalds",
 			"Marc Andreessen",
@@ -881,6 +900,7 @@
 		"unitNames": [
 			"Ea-nasir",
 			"Hiram I of Tyre",
+			"Hatshepsut",
 			"Alyattes of Lydia",
 			"Croesus",
 			"Wenamun",
@@ -898,6 +918,7 @@
 		"unitNames": [
 			"Pasion",
 			"Lü Buwei",
+			"Khadija bint Khuwaylid",
 			"Marcus Licinius Crassus",
 			"Zhang Qian",
 			"Gan Ying",
@@ -1399,6 +1420,7 @@
 		"unitNames": [
 			"Johann Wolfgang von Goethe",
 			"Jane Austen",
+			"Frederick Douglass",
 			"Mary Shelley",
 			"Victor Hugo",
 			"Edgar Allan Poe",
@@ -1448,6 +1470,7 @@
 		"unitNames": [
 			"Gustav Klimt",
 			"Henri Matisse",
+			"Charlie Chaplin",
 			"Pablo Picasso",
 			"Wassily Kandinsky",
 			"Diego Rivera",
@@ -1470,6 +1493,7 @@
 		"unitNames": [
 			"Rabindranath Tagore",
 			"Marcel Proust",
+			"J. R. R. Tolkien",
 			"Franz Kafka",
 			"James Joyce",
 			"Virginia Woolf",
@@ -1495,6 +1519,7 @@
 		"unitNames": [
 			"Claude Debussy",
 			"Maurice Ravel",
+			"Umm Kulthum",
 			"Ralph Vaughan Williams",
 			"Igor Stravinsky",
 			"Arnold Schoenberg",
@@ -1523,6 +1548,9 @@
 		"unitNames": [
 			"Norman Rockwell",
 			"Jackson Pollock",
+			"Akira Kurosawa",
+			"Muhammad Ali",
+			"Pelé",
 			"Mark Rothko",
 			"Francis Bacon (artist)",
 			"Andy Warhol",
@@ -1548,6 +1576,7 @@
 		"unitNames": [
 			"Samuel Beckett",
 			"Ray Bradbury",
+			"Maya Angelou",
 			"Kurt Vonnegut",
 			"J. D. Salinger",
 			"James Baldwin",
@@ -1571,6 +1600,9 @@
 		"unitNames": [
 			"Thelonious Monk",
 			"Dolly Parton",
+			"David Bowie",
+			"Freddie Mercury",
+			"Nina Simone",
 			"Miles Davis",
 			"John Coltrane",
 			"John Cage",
@@ -1721,6 +1753,7 @@
 		"unitNames": [
 			"John Paul II",
 			"Ruhollah Khomeini",
+			"Martin Luther King Jr.",
 			"Lech Wałęsa",
 			"Mother Teresa"
 		],
@@ -1743,6 +1776,56 @@
 		],
 		"uniques": [
 			"Only available <during the [Information era]>",
+			"Prophet"
+		]
+	},
+	{
+		"name": "[Prophet] - [Classical era]",
+		"unitNames": [
+			"Rabia of Basra"
+		],
+		"uniques": [
+			"Only available <during the [Classical era]>",
+			"Prophet"
+		]
+	},
+	{
+		"name": "[Prophet] - [Medieval era]",
+		"unitNames": [
+			"Francis of Assisi"
+		],
+		"uniques": [
+			"Only available <during the [Medieval era]>",
+			"Prophet"
+		]
+	},
+	{
+		"name": "[Prophet] - [Renaissance era]",
+		"unitNames": [
+			"Martin Luther"
+		],
+		"uniques": [
+			"Only available <during the [Renaissance era]>",
+			"Prophet"
+		]
+	},
+	{
+		"name": "[Prophet] - [Industrial era]",
+		"unitNames": [
+			"Harriet Tubman"
+		],
+		"uniques": [
+			"Only available <during the [Industrial era]>",
+			"Prophet"
+		]
+	},
+	{
+		"name": "[Prophet] - [Modern era]",
+		"unitNames": [
+			"Mahatma Gandhi"
+		],
+		"uniques": [
+			"Only available <during the [Modern era]>",
 			"Prophet"
 		]
 	}
