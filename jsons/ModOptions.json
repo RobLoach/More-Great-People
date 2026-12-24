@@ -1,7 +1,15 @@
 {
-    "isBaseRuleset": false,
-    "uniques": [
-        "Mod requires [Civ V - Gods & Kings]",
-        "Cannot be used as permanent audiovisual mod"
-    ]
+	"isBaseRuleset": false,
+	"unitNameGroupsToRemove": [
+		"General",
+		"Admiral",
+		"Artist",
+		"Merchant",
+		"Engineer",
+		"Scientist"
+	],
+	"uniques": [
+		"Mod requires [Civ V - Gods & Kings]",
+		"Cannot be used as permanent audiovisual mod"
+	]
 }

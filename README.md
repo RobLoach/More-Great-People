@@ -6,7 +6,7 @@
 
 ## Requirements
 
-- An Unciv version that includes [yairm210/Unciv#14197](https://github.com/yairm210/Unciv/pull/14197)
+- Unciv 4.22.11 or later
 - The *Civ V - Gods & Kings* ruleset
 
 ## Installation
@@ -30,7 +30,7 @@ Names live in [`jsons/UnitNameGroups.json`](jsons/UnitNameGroups.json). Each gro
 }
 ```
 
-Types: General, Khan, Admiral, Scientist, Engineer, Merchant, Artist, Writer, Musician and Prophet. Writer and Musician groups are only used by rulesets that have those Great People.
+Types: General, Khan, Admiral, Scientist, Engineer, Merchant, Artist, Writer, Musician and Prophet. Writer and Musician groups are only used by rulesets that have those Great People. Khan names are available in every era.
 
 ## Contributing names
 

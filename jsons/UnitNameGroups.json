@@ -69,7 +69,7 @@
 		]
 	},
 	{
-		"name": "[Khan] - [Medieval era]",
+		"name": "Khan",
 		"unitNames": [
 			"Genghis Khan",
 			"Subutai",
@@ -83,16 +83,7 @@
 			"Chagatai Khan",
 			"Tolui",
 			"Berke Khan",
-			"Kaidu"
-		],
-		"uniques": [
-			"Only available <during the [Medieval era]>",
-			"Khan"
-		]
-	},
-	{
-		"name": "[Khan] - [Renaissance era]",
-		"unitNames": [
+			"Kaidu",
 			"Dayan Khan",
 			"Mandukhai Khatun",
 			"Altan Khan",
@@ -103,10 +94,6 @@
 			"Abtai Sain Khan",
 			"Gushi Khan",
 			"Erdeni Batur"
-		],
-		"uniques": [
-			"Only available <during the [Renaissance era]>",
-			"Khan"
 		]
 	},
 	{
