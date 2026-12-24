@@ -35,7 +35,6 @@
 			"Nakayama Miki",
 			"Nanak Dev",
 			"Narayana Guru",
-			"Orunmila",
 			"Popé",
 			"Rishabha",
 			"Salih ibn Tarif",
@@ -153,7 +152,6 @@
 			"John Hawkwood",
 			"Baybars",
 			"El Cid",
-			"Joan of Arc",
 			"Minamoto no Yoshitsune",
 			"Alexander Nevsky",
 			"Basil II",
@@ -168,6 +166,7 @@
 	{
 		"name": "[General] - [Renaissance era]",
 		"unitNames": [
+			"Joan of Arc",
 			"Johan Tserclaes, Count of Tilly",
 			"Albrecht von Wallenstein",
 			"Maurice of Nassau",
@@ -388,7 +387,7 @@
 		"name": "[Admiral] - [Industrial era]",
 		"unitNames": [
 			"Lord Nelson",
-			"Matthew Perry",
+			"Matthew C. Perry",
 			"David Farragut",
 			"George Dewey",
 			"Fernando Villaamil",
@@ -1032,6 +1031,7 @@
 		"name": "[Merchant] - [Information era]",
 		"unitNames": [
 			"Bill Gates",
+			"Warren Buffett",
 			"Elon Musk",
 			"Jeff Bezos",
 			"Jack Ma",
@@ -1078,7 +1078,6 @@
 	{
 		"name": "[Merchant] - [Future era]",
 		"unitNames": [
-			"Warren Buffett",
 			"Bernard Arnault",
 			"Mukesh Ambani",
 			"Satya Nadella",
@@ -1525,7 +1524,7 @@
 			"Norman Rockwell",
 			"Jackson Pollock",
 			"Mark Rothko",
-			"Francis Bacon",
+			"Francis Bacon (artist)",
 			"Andy Warhol",
 			"Roy Lichtenstein",
 			"Yayoi Kusama",
@@ -1571,6 +1570,7 @@
 		"name": "[Musician] - [Atomic era]",
 		"unitNames": [
 			"Thelonious Monk",
+			"Dolly Parton",
 			"Miles Davis",
 			"John Coltrane",
 			"John Cage",
@@ -1707,7 +1707,6 @@
 		"name": "[Musician] - [Future era]",
 		"unitNames": [
 			"Paul McCartney",
-			"Dolly Parton",
 			"Yo-Yo Ma",
 			"Rosalía",
 			"Jacob Collier"
